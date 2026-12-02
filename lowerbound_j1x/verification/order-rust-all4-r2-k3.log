@@ -1,0 +1,56 @@
+warning: unused import: `HashSet`
+  --> src/main.rs:19:33
+   |
+19 | use std::collections::{HashMap, HashSet};
+   |                                 ^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `val` is never read
+   --> src/main.rs:360:48
+    |
+360 |     struct Memo<'a> { stamp: &'a mut Vec<u32>, val: &'a mut Vec<u8>, ep: u32, tt: &'a mut Vec<(u64, [u64; 14], u8)>, ttmask: usize,...
+    |            ---- field in this struct           ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: field `pm` is never read
+   --> src/main.rs:370:102
+    |
+370 |     struct Gr<'a> { its: &'a [It], gc: &'a [usize], gm: &'a [usize], sh: &'a [u32], mk: &'a [usize], pm: &'a [u32], done: usize, cl...
+    |            -- field in this struct                                                                   ^^
+
+warning: `colorlb` (bin "colorlb" test) generated 3 warnings (run `cargo fix --bin "colorlb" -p colorlb --tests` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 0.02s
+     Running unittests src/main.rs (lowerbound/target/release/deps/colorlb-4a4373aa8c543dce)
+
+running 1 test
+test j1max::exhaustive::every_distance ... J1X K=3 DEPTH=true STAY=true G2=true DIG=true G3=true order=R2
+d=0 representatives=1 total=1 lane_sorted=1
+d=1 representatives=1 total=2 lane_sorted=5
+d=2 representatives=3 total=5 lane_sorted=33
+d=3 representatives=10 total=15 lane_sorted=195
+d=4 representatives=45 total=60 lane_sorted=1091
+d=5 representatives=176 total=236 lane_sorted=5053
+d=6 representatives=586 total=822 lane_sorted=18726
+d=7 representatives=1650 total=2472 lane_sorted=57954
+d=8 representatives=4294 total=6766 lane_sorted=160292
+d=9 representatives=10434 total=17200 lane_sorted=410064
+d=10 representatives=22690 total=39890 lane_sorted=953228
+d=11 representatives=46471 total=86361 lane_sorted=2066978
+d=12 representatives=84932 total=171293 lane_sorted=4102851
+d=13 representatives=138937 total=310230 lane_sorted=7434401
+d=14 representatives=207466 total=517696 lane_sorted=12409851
+d=15 representatives=256093 total=773789 lane_sorted=18552295
+d=16 representatives=290455 total=1064244 lane_sorted=25518900
+d=17 representatives=237375 total=1301619 lane_sorted=31212150
+d=18 representatives=175007 total=1476626 lane_sorted=35408217
+d=19 representatives=63019 total=1539645 lane_sorted=36918621
+d=20 representatives=20721 total=1560366 lane_sorted=37415094
+d=21 representatives=1440 total=1561806 lane_sorted=37449426
+d=22 representatives=15 total=1561821 lane_sorted=37449732
+representatives=1561821 lane_sorted=37449732 labelled=4414410000 violations=0 tight=29307297 gap_sum=8936571 max_goal_distance=22
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 30 filtered out; finished in 46.63s
+

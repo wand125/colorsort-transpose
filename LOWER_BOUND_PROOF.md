@@ -455,3 +455,13 @@ J1max を強めた下界（居座りの延長など）の証明は、この形�
 
 証明探索の状態数（レーンの並べ替えで同一視）: 4 色 B=21 は 25 → 24、5 色 B=36 は 1,977 → 1,727（13% 減）。
 J1 で状態数が 3〜16 分の 1 になったのに比べて小さく、1 回の計算は k の数だけ重くなるので、いまは実装しない。
+
+## 強化版の下界 J1X（T(7) = 78 に使用）
+
+T(7) ≥ 78 の証明（`results/logs/prove7J1X_78.log`）は、J・J1 に次の罰を加えた下界 J1X を使った。実装と証明は `lowerbound_j1x/` にある。
+
+- レーンごとの罰 pen_k（`lowerbound_j1x/proofs/J1MAX_PROOF.md`）
+- 深さの罰 H（`DEPTH_PROOF.md`）、延長滞在 M1（`EXTSTAY_PROOF.md`）、押しのけ入りの通しの割り当て G2 と系 G3（`G2_PROOF.md`）、
+  掘り出し Dig（`DIG_PROOF.md`）、積む順の規則 ORD・R2（`ORDER_PROOF.md`）、その探索の打ち切りと単調性（`ORDER_SEARCH_PROOF.md`）
+
+照合（4 色の全局面で超過 0、7〜9 色の最良解の上で超過 0）と実行の記録は `lowerbound_j1x/README.md` を参照。

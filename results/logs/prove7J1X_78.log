@@ -1,0 +1,679 @@
+N=7 B=78: 初期状態の下界 68
+disk block=1917396 key_bytes=32 memory_gb=24 resume=false
+g=1 layer=1 total=2 0.1s J呼び出し 1 計算 1 計 0.0s 節点 0 通過 1 0.0s 近道 1 J1 rejected 0 aborted 0
+disk peak_bytes=1034 written_keys=1 g=1 part_bytes=64 work_peak_bytes=64 layer_bytes=64 layer_keys=1 layer_ms=72 finish_j_look=1 finish_j_calc=1
+g=2 layer=2 total=4 0.1s J呼び出し 3 計算 3 計 0.0s 節点 0 通過 3 0.0s 近道 3 J1 rejected 0 aborted 0
+disk peak_bytes=1266 written_keys=4 g=2 part_bytes=160 work_peak_bytes=160 layer_bytes=96 layer_keys=2 layer_ms=56 finish_j_look=2 finish_j_calc=2
+g=3 layer=6 total=10 0.2s J呼び出し 9 計算 9 計 0.0s 節点 0 通過 9 0.0s 近道 9 J1 rejected 0 aborted 0
+disk peak_bytes=1555 written_keys=8 g=3 part_bytes=288 work_peak_bytes=288 layer_bytes=224 layer_keys=6 layer_ms=31 finish_j_look=6 finish_j_calc=6
+g=4 layer=23 total=33 0.2s J呼び出し 32 計算 30 計 0.0s 節点 0 通過 30 0.0s 近道 30 J1 rejected 0 aborted 0
+disk peak_bytes=2966 written_keys=30 g=4 part_bytes=992 work_peak_bytes=992 layer_bytes=768 layer_keys=23 layer_ms=32 finish_j_look=23 finish_j_calc=21
+g=5 layer=89 total=122 0.2s J呼び出し 121 計算 99 計 0.0s 節点 0 通過 99 0.0s 近道 99 J1 rejected 0 aborted 0
+disk peak_bytes=8441 written_keys=114 g=5 part_bytes=3680 work_peak_bytes=3680 layer_bytes=2880 layer_keys=89 layer_ms=42 finish_j_look=89 finish_j_calc=69
+g=6 layer=389 total=511 0.3s J呼び出し 510 計算 334 計 0.0s 節点 0 通過 334 0.0s 近道 334 J1 rejected 0 aborted 0
+disk peak_bytes=32966 written_keys=495 g=6 part_bytes=15872 work_peak_bytes=15872 layer_bytes=12512 layer_keys=389 layer_ms=62 finish_j_look=389 finish_j_calc=235
+g=7 layer=1857 total=2368 0.5s J呼び出し 2367 計算 1190 計 0.0s 節点 0 通過 1190 0.0s 近道 1190 J1 rejected 0 aborted 0
+disk peak_bytes=150520 written_keys=2312 g=7 part_bytes=74016 work_peak_bytes=74016 layer_bytes=59744 layer_keys=1857 layer_ms=158 finish_j_look=1857 finish_j_calc=856
+g=8 layer=8499 total=10867 1.1s J呼び出し 10866 計算 4171 計 0.1s 節点 21 通過 4171 0.1s 近道 4168 J1 rejected 0 aborted 0
+disk peak_bytes=691202 written_keys=10690 g=8 part_bytes=342112 work_peak_bytes=342112 layer_bytes=273312 layer_keys=8499 layer_ms=660 finish_j_look=8499 finish_j_calc=2981
+g=9 layer=38464 total=49331 2.4s J呼び出し 49330 計算 13654 計 0.3s 節点 112 通過 13654 0.3s 近道 13638 J1 rejected 0 aborted 0
+disk peak_bytes=3129580 written_keys=48622 g=9 part_bytes=1555936 work_peak_bytes=1555936 layer_bytes=1232896 layer_keys=38464 layer_ms=1275 finish_j_look=38464 finish_j_calc=9483
+  progress checked=26095 passed=9728 candidates~218760 600.0s
+  progress checked=32361 passed=12411 candidates~218760 1200.0s
+  progress checked=38018 passed=14678 candidates~218760 1800.0s
+  progress checked=45892 passed=18125 candidates~218760 2400.0s
+  progress checked=48638 passed=19311 candidates~218760 3000.0s
+  progress checked=54296 passed=21763 candidates~218760 3600.0s
+  progress checked=67743 passed=26657 candidates~218760 4200.0s
+  progress checked=70456 passed=27851 candidates~218760 4800.0s
+  progress checked=83478 passed=32718 candidates~218760 5400.0s
+  progress checked=99322 passed=39210 candidates~218760 6000.0s
+  progress checked=101908 passed=40417 candidates~218760 6600.0s
+  progress checked=102069 passed=40497 candidates~218760 7200.0s
+  progress checked=102073 passed=40501 candidates~218760 7800.0s
+  progress checked=102075 passed=40503 candidates~218760 8400.0s
+  progress checked=102077 passed=40504 candidates~218760 9000.0s
+  progress checked=102077 passed=40504 candidates~218760 9600.0s
+  progress checked=102078 passed=40505 candidates~218760 10200.0s
+  progress checked=102078 passed=40505 candidates~218760 10800.0s
+  progress checked=102078 passed=40505 candidates~218760 11400.0s
+  progress checked=102078 passed=40505 candidates~218760 12000.0s
+  progress checked=102078 passed=40505 candidates~218760 12600.0s
+  progress checked=104681 passed=41793 candidates~218760 13200.0s
+  progress checked=104739 passed=41836 candidates~218760 13800.0s
+  progress checked=104741 passed=41838 candidates~218760 14400.0s
+  progress checked=104741 passed=41838 candidates~218760 15000.0s
+--- 2026-11-28 21:32:45 区画の境目で待つのを減らすため止めて再開（COLORLB_FINISH_MIN=200000）
+N=7 B=78: 初期状態の下界 68
+disk block=1917396 key_bytes=32 memory_gb=24 resume=true
+disk resumed g=9 layer=38464 total=49331
+disk progress resumed g=9 phase=finish offset=38464 serial=1 parts=38
+  progress checked=16381 passed=6973 candidates~218760 600.0s
+  progress checked=22079 passed=9413 candidates~218760 1200.0s
+  progress checked=29360 passed=12572 candidates~218760 1800.0s
+  progress checked=36280 passed=15609 candidates~218760 2400.0s
+  progress checked=38906 passed=16870 candidates~218760 3000.0s
+  progress checked=40465 passed=17553 candidates~218760 3600.0s
+  progress checked=42385 passed=18458 candidates~218760 4200.0s
+  progress checked=44922 passed=19662 candidates~218760 4800.0s
+  progress checked=46131 passed=20146 candidates~218760 5400.0s
+  progress checked=49080 passed=21495 candidates~218760 6000.0s
+  progress checked=50613 passed=22212 candidates~218760 6600.1s
+  progress checked=51395 passed=22523 candidates~218760 7200.1s
+  progress checked=52843 passed=23244 candidates~218760 7800.1s
+  progress checked=55227 passed=24295 candidates~218760 8400.1s
+  progress checked=57390 passed=25125 candidates~218760 9000.1s
+  progress checked=59067 passed=25874 candidates~218760 9600.1s
+  progress checked=61719 passed=27094 candidates~218760 10200.1s
+  progress checked=63154 passed=27808 candidates~218760 10800.1s
+  progress checked=63431 passed=27978 candidates~218760 11400.1s
+  progress checked=64458 passed=28536 candidates~218760 12000.1s
+  progress checked=64908 passed=28784 candidates~218760 12600.1s
+  progress checked=65370 passed=28996 candidates~218760 13200.1s
+  progress checked=65618 passed=29187 candidates~218760 13800.1s
+  progress checked=66558 passed=29778 candidates~218760 14400.1s
+  progress checked=66760 passed=29888 candidates~218760 15000.1s
+  progress checked=67492 passed=30261 candidates~218760 15600.2s
+  progress checked=67847 passed=30409 candidates~218760 16200.2s
+  progress checked=68104 passed=30518 candidates~218760 16800.2s
+  progress checked=68152 passed=30558 candidates~218760 17400.2s
+  progress checked=68335 passed=30643 candidates~218760 18000.2s
+  progress checked=68873 passed=30956 candidates~218760 18600.2s
+  progress checked=69228 passed=31182 candidates~218760 19200.2s
+  progress checked=69241 passed=31189 candidates~218760 19800.2s
+  progress checked=69766 passed=31381 candidates~218760 20400.2s
+  progress checked=70376 passed=31677 candidates~218760 21000.2s
+  progress checked=70585 passed=31843 candidates~218760 21600.2s
+  progress checked=70641 passed=31881 candidates~218760 22200.2s
+  progress checked=70657 passed=31892 candidates~218760 22800.2s
+  progress checked=70680 passed=31900 candidates~218760 23400.2s
+  progress checked=70757 passed=31941 candidates~218760 24000.2s
+  progress checked=70788 passed=31957 candidates~218760 24600.2s
+  progress checked=70792 passed=31961 candidates~218760 25200.2s
+  progress checked=70792 passed=31961 candidates~218760 25800.2s
+  progress checked=70798 passed=31965 candidates~218760 26400.2s
+  progress checked=70804 passed=31968 candidates~218760 27000.2s
+  progress checked=70828 passed=31983 candidates~218760 27600.2s
+  progress checked=70836 passed=31986 candidates~218760 28200.2s
+  progress checked=70836 passed=31986 candidates~218760 28800.2s
+  progress checked=70836 passed=31986 candidates~218760 29400.2s
+  progress checked=70836 passed=31986 candidates~218760 30000.2s
+  progress checked=70837 passed=31987 candidates~218760 30600.2s
+g=10 layer=72494 total=121825 43879.1s J呼び出し 70838 計算 14651 計 1.2s 節点 196020 通過 14597 1.2s 近道 14386 J1 rejected 2035 aborted 0
+disk peak_bytes=10840218 written_keys=218760 g=10 part_bytes=7000352 work_peak_bytes=7000352 layer_bytes=2321056 layer_keys=72494 layer_ms=30836793 finish_j_look=70838 finish_j_calc=14651
+  progress checked=82400 passed=40316 candidates~460818 31200.3s
+  progress checked=116627 passed=57698 candidates~460818 31800.3s
+  progress checked=153857 passed=75271 candidates~460818 32400.3s
+  progress checked=208307 passed=101494 candidates~460818 33000.3s
+  progress checked=226282 passed=110762 candidates~460818 33600.3s
+  progress checked=254439 passed=124142 candidates~460818 34200.3s
+  progress checked=266264 passed=129740 candidates~460818 34800.3s
+  progress checked=286127 passed=139381 candidates~460818 35400.3s
+  progress checked=301426 passed=147071 candidates~460818 36000.3s
+  progress checked=319039 passed=157116 candidates~460818 36600.3s
+  progress checked=320903 passed=158211 candidates~460818 37200.3s
+  progress checked=325558 passed=161225 candidates~460818 37800.3s
+  progress checked=328298 passed=163072 candidates~460818 38400.3s
+  progress checked=329901 passed=164173 candidates~460818 39000.3s
+  progress checked=330766 passed=164856 candidates~460818 39600.3s
+  progress checked=331485 passed=165414 candidates~460818 40200.4s
+  progress checked=331882 passed=165734 candidates~460818 40800.4s
+  progress checked=333635 passed=166935 candidates~460818 41400.4s
+  progress checked=334785 passed=167666 candidates~460818 42000.4s
+  progress checked=335624 passed=168249 candidates~460818 42600.4s
+  progress checked=337221 passed=169300 candidates~460818 43200.4s
+  progress checked=337614 passed=169570 candidates~460818 43800.4s
+  progress checked=338706 passed=170282 candidates~460818 44400.4s
+  progress checked=339267 passed=170648 candidates~460818 45000.4s
+  progress checked=339370 passed=170751 candidates~460818 45600.4s
+  progress checked=339705 passed=171028 candidates~460818 46200.4s
+  progress checked=339922 passed=171225 candidates~460818 46800.4s
+  progress checked=340354 passed=171595 candidates~460818 47400.4s
+  progress checked=340934 passed=172024 candidates~460818 48000.4s
+  progress checked=341785 passed=172650 candidates~460818 48600.4s
+  progress checked=341965 passed=172804 candidates~460818 49200.4s
+  progress checked=342162 passed=172973 candidates~460818 49800.4s
+  progress checked=342723 passed=173417 candidates~460818 50400.4s
+  progress checked=344012 passed=174314 candidates~460818 51000.4s
+  progress checked=345047 passed=175098 candidates~460818 51600.4s
+  progress checked=345978 passed=175768 candidates~460818 52200.5s
+  progress checked=347000 passed=176459 candidates~460818 52800.5s
+  progress checked=347690 passed=176936 candidates~460818 53400.5s
+  progress checked=348092 passed=177186 candidates~460818 54000.5s
+  progress checked=348708 passed=177634 candidates~460818 54600.5s
+  progress checked=349095 passed=177926 candidates~460818 55200.5s
+  progress checked=349409 passed=178197 candidates~460818 55800.5s
+  progress checked=350494 passed=178935 candidates~460818 56400.5s
+  progress checked=352861 passed=180418 candidates~460818 57000.5s
+  progress checked=354433 passed=181593 candidates~460818 57600.5s
+  progress checked=355379 passed=182230 candidates~460818 58200.5s
+  progress checked=356714 passed=183095 candidates~460818 58800.5s
+  progress checked=357377 passed=183520 candidates~460818 59400.5s
+  progress checked=358647 passed=184293 candidates~460818 60000.5s
+  progress checked=359061 passed=184579 candidates~460818 60600.5s
+  progress checked=359936 passed=185149 candidates~460818 61200.5s
+  progress checked=361525 passed=186118 candidates~460818 61800.5s
+  progress checked=362449 passed=186658 candidates~460818 62400.5s
+  progress checked=363280 passed=187272 candidates~460818 63000.5s
+  progress checked=365037 passed=188309 candidates~460818 63600.5s
+  progress checked=365868 passed=188854 candidates~460818 64200.5s
+  progress checked=367974 passed=190236 candidates~460818 64800.5s
+  progress checked=369892 passed=191436 candidates~460818 65400.5s
+  progress checked=370221 passed=191660 candidates~460818 66000.5s
+  progress checked=370399 passed=191777 candidates~460818 66600.5s
+  progress checked=370416 passed=191789 candidates~460818 67200.5s
+  progress checked=370417 passed=191790 candidates~460818 67800.5s
+  progress checked=370418 passed=191791 candidates~460818 68400.5s
+  progress checked=370419 passed=191792 candidates~460818 69000.5s
+  progress checked=370419 passed=191792 candidates~460818 69600.5s
+  progress checked=370419 passed=191792 candidates~460818 70200.5s
+  progress checked=370419 passed=191792 candidates~460818 70800.5s
+  progress checked=370419 passed=191792 candidates~460818 71400.5s
+  progress checked=370419 passed=191792 candidates~460818 72000.5s
+  progress checked=370419 passed=191792 candidates~460818 72600.5s
+g=11 layer=191795 total=313620 86215.9s J呼び出し 441265 計算 78304 計 8.0s 節点 6182935 通過 77668 7.2s 近道 75805 J1 rejected 13091 aborted 0
+disk peak_bytes=24445717 written_keys=460818 g=11 part_bytes=14746208 work_peak_bytes=14746208 layer_bytes=6137536 layer_keys=191795 layer_ms=42336792 finish_j_look=370427 finish_j_calc=63653
+  progress checked=37502 passed=13562 candidates~1257424 73200.5s
+  progress checked=319457 passed=147157 candidates~1257424 73800.5s
+  progress checked=483881 passed=218163 candidates~1257424 74400.5s
+  progress checked=634704 passed=284552 candidates~1257424 75000.5s
+  progress checked=645736 passed=290518 candidates~1257424 75600.5s
+  progress checked=807072 passed=365367 candidates~1257424 76200.5s
+  progress checked=807299 passed=365593 candidates~1257424 76800.5s
+  progress checked=854745 passed=388326 candidates~1257424 77400.6s
+  progress checked=889461 passed=406431 candidates~1257424 78000.6s
+  progress checked=899325 passed=411784 candidates~1257424 78600.6s
+  progress checked=902922 passed=414127 candidates~1257424 79200.6s
+  progress checked=913011 passed=420408 candidates~1257424 79800.6s
+  progress checked=918380 passed=423614 candidates~1257424 80400.6s
+  progress checked=922777 passed=426409 candidates~1257424 81000.6s
+  progress checked=932183 passed=432342 candidates~1257424 81600.6s
+  progress checked=937441 passed=435654 candidates~1257424 82200.6s
+  progress checked=941084 passed=438162 candidates~1257424 82800.6s
+  progress checked=949322 passed=442911 candidates~1257424 83400.6s
+  progress checked=955040 passed=446616 candidates~1257424 84000.6s
+  progress checked=959217 passed=449345 candidates~1257424 84600.6s
+  progress checked=961340 passed=450845 candidates~1257424 85200.6s
+  progress checked=963142 passed=452178 candidates~1257424 85800.6s
+  progress checked=966217 passed=453911 candidates~1257424 86400.6s
+  progress checked=967892 passed=454840 candidates~1257424 87000.6s
+  progress checked=967944 passed=454885 candidates~1257424 87600.6s
+  progress checked=967989 passed=454907 candidates~1257424 88200.6s
+  progress checked=967989 passed=454907 candidates~1257424 88800.6s
+  progress checked=967989 passed=454907 candidates~1257424 89400.6s
+  progress checked=968019 passed=454911 candidates~1257424 90000.6s
+  progress checked=981457 passed=462719 candidates~1257424 90600.6s
+  progress checked=989075 passed=467158 candidates~1257424 91200.6s
+  progress checked=993986 passed=469767 candidates~1257424 91800.6s
+  progress checked=999010 passed=472539 candidates~1257424 92400.7s
+  progress checked=1002683 passed=474752 candidates~1257424 93000.7s
+  progress checked=1004132 passed=475582 candidates~1257424 93600.7s
+  progress checked=1006912 passed=477169 candidates~1257424 94200.7s
+  progress checked=1009781 passed=478864 candidates~1257424 94800.7s
+  progress checked=1013125 passed=480449 candidates~1257424 95400.7s
+  progress checked=1013200 passed=480491 candidates~1257424 96000.7s
+  progress checked=1013228 passed=480504 candidates~1257424 96600.7s
+  progress checked=1013243 passed=480509 candidates~1257424 97200.7s
+g=12 layer=480514 total=794134 110249.8s J呼び出し 1454513 計算 201624 計 19.5s 節点 42794110 通過 198121 15.5s 近道 190876 J1 rejected 54569 aborted 0
+disk peak_bytes=64077006 written_keys=1257424 g=12 part_bytes=40237600 work_peak_bytes=40237600 layer_bytes=15376672 layer_keys=480514 layer_ms=24033878 finish_j_look=1013248 finish_j_calc=123320
+  progress checked=373051 passed=122194 candidates~3242376 97800.7s
+  progress checked=744056 passed=263380 candidates~3242376 98400.7s
+  progress checked=1135730 passed=403094 candidates~3242376 99000.7s
+  progress checked=1298230 passed=456770 candidates~3242376 99600.7s
+  progress checked=1298258 passed=456782 candidates~3242376 100200.7s
+  progress checked=1624390 passed=571582 candidates~3242376 100800.7s
+  progress checked=2158116 passed=763874 candidates~3242376 101400.7s
+  progress checked=2269331 passed=811685 candidates~3242376 102000.7s
+  progress checked=2269337 passed=811691 candidates~3242376 102600.7s
+  progress checked=2269340 passed=811694 candidates~3242376 103200.7s
+  progress checked=2269341 passed=811695 candidates~3242376 103800.7s
+  progress checked=2269350 passed=811698 candidates~3242376 104400.7s
+  progress checked=2269377 passed=811713 candidates~3242376 105000.7s
+  progress checked=2269378 passed=811714 candidates~3242376 105600.7s
+  progress checked=2269378 passed=811714 candidates~3242376 106200.7s
+  progress checked=2269378 passed=811714 candidates~3242376 106800.7s
+--- 2026-11-30 03:16:53 進まない局面を見るため、途中の局面の報告つきで再開
+N=7 B=78: 初期状態の下界 68
+disk block=1917396 key_bytes=32 memory_gb=24 resume=true
+disk resumed g=12 layer=480514 total=794134
+disk progress resumed g=12 phase=finish offset=480514 serial=1 parts=11
+  progress checked=482134 passed=178768 candidates~3242376 600.0s hist=169232/184797/115164/11930/910/101
+inflight worker=2 g=13 secs=650.0 state=67 77764 1234521 1234563 1234565 1234567 1234567 1234567
+inflight worker=5 g=13 secs=660.5 state=67 77765 1234521 1234563 1234564 1234567 1234567 1234567
+inflight worker=6 g=13 secs=697.5 state=7 777766 1234521 1234563 1234564 1234565 1234567 1234567
+inflight worker=14 g=13 secs=617.8 state=67 77763 1234521 1234564 1234565 1234567 1234567 1234567
+inflight worker=20 g=13 secs=724.3 state=67 77764 1234531 1234562 1234565 1234567 1234567 1234567
+  progress checked=482965 passed=179336 candidates~3242376 1200.0s hist=169351/185177/115393/11979/945/120
+slow g=13 secs=786.362778882 state=64 77676 1234521 1234553 1234567 1234567 1234567 1234567
+slow g=13 secs=1079.023471455 state=67 77763 1234521 1234564 1234565 1234567 1234567 1234567
+slow g=13 secs=1094.354755012 state=63 77676 1234521 1234554 1234567 1234567 1234567 1234567
+inflight worker=2 g=13 secs=1250.0 state=67 77764 1234521 1234563 1234565 1234567 1234567 1234567
+inflight worker=5 g=13 secs=1260.5 state=67 77765 1234521 1234563 1234564 1234567 1234567 1234567
+inflight worker=6 g=13 secs=1297.5 state=7 777766 1234521 1234563 1234564 1234565 1234567 1234567
+inflight worker=7 g=13 secs=1171.5 state=64 77767 1234521 1234563 1234565 1234567 1234567 1234567
+inflight worker=15 g=13 secs=1191.8 state=63 77767 1234521 1234564 1234565 1234567 1234567 1234567
+inflight worker=16 g=13 secs=1182.9 state=65 77767 1234521 1234563 1234564 1234567 1234567 1234567
+inflight worker=20 g=13 secs=1324.3 state=67 77764 1234531 1234562 1234565 1234567 1234567 1234567
+  progress checked=482970 passed=179341 candidates~3242376 1800.0s hist=169351/185177/115393/11979/945/125
+slow g=13 secs=1734.722875555 state=67 77764 1234531 1234562 1234565 1234567 1234567 1234567
+inflight worker=2 g=13 secs=1850.0 state=67 77764 1234521 1234563 1234565 1234567 1234567 1234567
+inflight worker=5 g=13 secs=1860.5 state=67 77765 1234521 1234563 1234564 1234567 1234567 1234567
+inflight worker=6 g=13 secs=1897.5 state=7 777766 1234521 1234563 1234564 1234565 1234567 1234567
+inflight worker=7 g=13 secs=1771.5 state=64 77767 1234521 1234563 1234565 1234567 1234567 1234567
+inflight worker=15 g=13 secs=1791.8 state=63 77767 1234521 1234564 1234565 1234567 1234567 1234567
+inflight worker=16 g=13 secs=1782.9 state=65 77767 1234521 1234563 1234564 1234567 1234567 1234567
+  progress checked=482971 passed=179342 candidates~3242376 2400.0s hist=169351/185177/115393/11979/945/126
+slow g=13 secs=1955.662028974 state=67 77764 1234521 1234563 1234565 1234567 1234567 1234567
+--- 2026-11-30 04:01:12 節点の上限 2000 万を入れて再開（重い局面は打ち切って通す。刈らない方向なので健全）
+N=7 B=78: 初期状態の下界 68
+disk prove failed: checkpoint settings/version mismatch
+N=7 B=78: 初期状態の下界 68
+disk prove failed: progress settings mismatch
+N=7 B=78: 初期状態の下界 68
+disk block=1917396 key_bytes=32 memory_gb=24 resume=true
+disk resumed g=12 layer=480514 total=794134
+disk progress resumed g=12 phase=finish offset=480514 serial=1 parts=11
+  progress checked=502050 passed=189556 candidates~3242376 600.0s hist=170156/191004/125835/13757/1238/60
+  progress checked=603208 passed=250154 candidates~3242376 1200.0s hist=191053/228772/158779/21134/3250/220
+  progress checked=738736 passed=327638 candidates~3242376 1800.0s hist=215831/279400/206738/31231/5219/317
+g=13 layer=1010228 total=1804362 116304.8s J呼び出し 839838 計算 148628 計 10.8s 節点 33785455 通過 145358 8.3s 近道 139287 J1 rejected 19761 aborted 0
+disk peak_bytes=157601873 written_keys=3242376 g=13 part_bytes=103756064 work_peak_bytes=103756064 layer_bytes=32327840 layer_keys=1010228 layer_ms=2191235 finish_j_look=839838 finish_j_calc=148628
+  progress checked=308141 passed=71326 candidates~7191213 2400.0s hist=85061/137926/79217/5911/26/0
+  progress checked=1209781 passed=336682 candidates~7191213 3000.0s hist=334298/542513/304790/27877/301/2
+  progress checked=2039931 passed=591212 candidates~7191213 3600.0s hist=556804/911586/520324/50654/557/6
+  progress checked=2737978 passed=780248 candidates~7191213 4200.0s hist=733775/1210854/716913/75609/814/13
+  progress checked=3598252 passed=1020162 candidates~7191213 4800.0s hist=1031124/1558035/909172/98817/1090/14
+  progress checked=4579052 passed=1311469 candidates~7191213 5400.0s hist=1393662/1935253/1128652/120033/1430/22
+  progress checked=5078504 passed=1478802 candidates~7191213 6000.0s hist=1531978/2161563/1246658/135686/2542/77
+  progress checked=5314508 passed=1600186 candidates~7191213 6600.0s hist=1578520/2260481/1322824/148389/4148/146
+  progress checked=5579659 passed=1735589 candidates~7191213 7200.0s hist=1618732/2368564/1421361/165194/5628/180
+  progress checked=5843551 passed=1861574 candidates~7191213 7800.0s hist=1668561/2475251/1511477/180770/7278/214
+g=14 layer=1870423 total=3674785 121993.3s J呼び出し 6706615 計算 860464 計 72.8s 節点 281413122 通過 843503 53.4s 近道 800589 J1 rejected 229681 aborted 0
+disk peak_bytes=337684890 written_keys=7191213 g=14 part_bytes=230118848 work_peak_bytes=230118848 layer_bytes=59854688 layer_keys=1870423 layer_ms=5688510 finish_j_look=5866777 finish_j_calc=711836
+  progress checked=736268 passed=128083 candidates~13942690 8400.0s hist=178295/374305/162960/20580/128/0
+  progress checked=1782009 passed=369966 candidates~13942690 9000.0s hist=455392/875671/407148/43554/242/2
+  progress checked=2702795 passed=576452 candidates~13942690 9600.0s hist=673899/1313528/648495/66492/379/2
+  progress checked=3720111 passed=787978 candidates~13942690 10200.0s hist=944684/1787131/900687/87047/557/5
+  progress checked=4343056 passed=940430 candidates~13942690 10800.0s hist=1081896/2062231/1083122/115009/791/7
+  progress checked=5087441 passed=1081918 candidates~13942690 11400.0s hist=1253791/2406984/1285374/140239/1045/8
+  progress checked=6157164 passed=1297192 candidates~13942690 12000.0s hist=1627576/2851449/1514271/162615/1244/9
+  progress checked=7055219 passed=1498939 candidates~13942690 12600.1s hist=1903485/3215059/1750539/184725/1402/9
+  progress checked=7911569 passed=1692426 candidates~13942690 13200.1s hist=2171343/3561323/1971703/205527/1661/12
+  progress checked=9029385 passed=1974993 candidates~13942690 13800.1s hist=2584544/3994825/2224009/224125/1869/13
+  progress checked=9752486 passed=2187089 candidates~13942690 14400.1s hist=2809492/4292971/2404728/242581/2689/25
+  progress checked=10150791 passed=2369229 candidates~13942690 15000.1s hist=2914373/4458043/2517016/257255/4046/58
+  progress checked=10455015 passed=2507670 candidates~13942690 15600.1s hist=2955180/4573864/2639350/281571/4974/76
+  progress checked=10874983 passed=2702966 candidates~13942690 16200.1s hist=3020893/4746440/2796014/305885/5665/86
+  progress checked=11198251 passed=2847984 candidates~13942690 16800.1s hist=3066289/4865077/2932480/327521/6789/95
+g=15 layer=2950316 total=6625101 131296.5s J呼び出し 18155541 計算 1858179 計 174.0s 節点 765317388 通過 1818655 124.8s 近道 1695811 J1 rejected 591077 aborted 0
+disk peak_bytes=632772652 written_keys=13942690 g=15 part_bytes=446166112 work_peak_bytes=446166112 layer_bytes=94412160 layer_keys=2950316 layer_ms=9303197 finish_j_look=11448926 finish_j_calc=997715
+  progress checked=246448 passed=32524 candidates~26683198 17400.1s hist=77445/101368/62568/5015/52/0
+  progress checked=1362640 passed=193045 candidates~26683198 18000.1s hist=404557/627701/305903/24323/156/0
+  progress checked=2592577 passed=391120 candidates~26683198 18600.1s hist=762019/1219518/568050/42727/263/0
+  progress checked=3763629 passed=569412 candidates~26683198 19200.1s hist=1097358/1786486/816947/62448/390/0
+  progress checked=4834381 passed=754323 candidates~26683198 19800.1s hist=1406427/2280835/1064821/81762/536/0
+  progress checked=6032030 passed=915990 candidates~26683198 20400.1s hist=1767444/2856154/1305481/102255/696/0
+  progress checked=6808933 passed=1057225 candidates~26683198 21000.1s hist=1937212/3203620/1543150/124084/867/0
+  progress checked=7567975 passed=1170727 candidates~26683198 21600.1s hist=2133948/3541947/1741974/148994/1112/0
+  progress checked=8541788 passed=1293117 candidates~26683198 22200.1s hist=2403989/4004078/1961058/171343/1320/0
+  progress checked=9876973 passed=1500404 candidates~26683198 22800.1s hist=2904648/4583265/2195635/191953/1472/0
+  progress checked=10978891 passed=1676739 candidates~26683198 23400.1s hist=3252196/5090175/2419247/215665/1608/0
+  progress checked=12028092 passed=1836963 candidates~26683198 24000.1s hist=3591765/5552845/2643607/238111/1764/0
+  progress checked=12970997 passed=2024764 candidates~26683198 24600.1s hist=3891923/5960066/2855967/261083/1958/0
+  progress checked=14591150 passed=2295388 candidates~26683198 25200.1s hist=4508848/6674681/3128175/277335/2111/0
+  progress checked=15391108 passed=2505077 candidates~26683198 25800.1s hist=4709717/7030700/3344263/304216/2210/2
+  progress checked=16172051 passed=2761024 candidates~26683198 26400.1s hist=4969731/7365585/3510761/322795/3173/6
+  progress checked=16679951 passed=2958350 candidates~26683198 27000.1s hist=5114981/7580946/3640106/339206/4699/13
+  progress checked=17222120 passed=3185042 candidates~26683198 27600.1s hist=5202864/7802562/3849579/361951/5148/16
+  progress checked=17539776 passed=3296939 candidates~26683198 28200.1s hist=5235312/7924144/3984682/389989/5629/20
+  progress checked=18062118 passed=3521190 candidates~26683198 28800.1s hist=5310463/8141008/4189809/414902/5915/21
+  progress checked=18448421 passed=3658702 candidates~26683198 29400.1s hist=5358473/8299819/4339914/443751/6439/25
+  progress checked=18875175 passed=3828331 candidates~26683198 30000.1s hist=5420392/8480644/4498828/468016/7263/32
+g=16 layer=3973844 total=10598945 144612.4s J呼び出し 37439157 計算 3499684 計 335.5s 節点 1537818327 通過 3426236 244.0s 近道 3148803 J1 rejected 1128833 aborted 0
+disk peak_bytes=1135308793 written_keys=26683198 g=16 part_bytes=853862400 work_peak_bytes=853862400 layer_bytes=127164800 layer_keys=3973844 layer_ms=13315945 finish_j_look=19283616 finish_j_calc=1641505
+  progress checked=73157 passed=11220 candidates~39271606 30600.1s hist=33274/27950/11198/730/5/0
+  progress checked=1278904 passed=127418 candidates~39271606 31200.1s hist=429340/588520/237324/23690/30/0
+  progress checked=3272991 passed=381409 candidates~39271606 31800.1s hist=1193487/1532742/506473/40212/77/0
+  progress checked=4668939 passed=547628 candidates~39271606 32400.1s hist=1642098/2216762/747990/61958/131/0
+  progress checked=5975844 passed=692928 candidates~39271606 33000.2s hist=2023184/2881691/988223/82551/195/0
+  progress checked=7432641 passed=861888 candidates~39271606 33600.2s hist=2511774/3579675/1239010/101919/263/0
+  progress checked=8869526 passed=1002542 candidates~39271606 34200.2s hist=2928781/4318766/1502037/119572/370/0
+  progress checked=9826820 passed=1113282 candidates~39271606 34800.2s hist=3206821/4769039/1703926/146530/503/1
+  progress checked=10613463 passed=1207097 candidates~39271606 35400.2s hist=3372232/5173887/1891310/175364/668/2
+  progress checked=11912339 passed=1336465 candidates~39271606 36000.2s hist=3763768/5812963/2137859/197017/730/2
+  progress checked=13529134 passed=1547841 candidates~39271606 36600.2s hist=4433286/6492345/2389254/213233/1014/2
+  progress checked=14788776 passed=1700993 candidates~39271606 37200.2s hist=4834963/7079369/2642109/231154/1179/2
+  progress checked=16051351 passed=1849135 candidates~39271606 37800.2s hist=5248077/7652518/2900107/249241/1406/2
+  progress checked=17131614 passed=1990666 candidates~39271606 38400.2s hist=5577277/8130875/3152185/269731/1544/2
+  progress checked=18919187 passed=2223784 candidates~39271606 39000.2s hist=6422293/8808733/3401081/285133/1940/7
+  progress checked=20295553 passed=2465120 candidates~39271606 39600.2s hist=6778986/9500142/3716418/297949/2050/8
+  progress checked=21472452 passed=2661100 candidates~39271606 40200.2s hist=7167815/10004435/3984039/313919/2236/8
+  progress checked=22243570 passed=2961789 candidates~39271606 40800.2s hist=7413573/10326563/4168920/331363/3140/11
+  progress checked=22936074 passed=3210022 candidates~39271606 41400.2s hist=7619407/10624976/4339128/348473/4072/18
+  progress checked=23507462 passed=3415162 candidates~39271606 42000.2s hist=7780763/10871545/4485675/364035/5418/26
+  progress checked=24146709 passed=3656786 candidates~39271606 42600.2s hist=7926767/11140889/4685248/387952/5823/30
+  progress checked=24648514 passed=3820624 candidates~39271606 43200.2s hist=7999351/11347507/4879682/415889/6055/30
+  progress checked=24987624 passed=3918740 candidates~39271606 43800.2s hist=8032674/11469371/5032353/446746/6450/30
+  progress checked=25603461 passed=4162046 candidates~39271606 44400.2s hist=8120326/11746144/5258732/471600/6629/30
+  progress checked=26131063 passed=4338623 candidates~39271606 45000.2s hist=8204713/11969259/5454489/495446/7125/31
+  progress checked=26482058 passed=4438836 candidates~39271606 45600.2s hist=8246627/12099736/5606559/521446/7659/31
+  progress checked=27017738 passed=4613923 candidates~39271606 46200.2s hist=8348157/12330912/5790406/539971/8256/36
+g=17 layer=4763878 total=15362823 160757.7s J呼び出し 64928830 計算 5964214 計 590.0s 節点 2752680910 通過 5839673 433.3s 近道 5302676 J1 rejected 1762346 aborted 0
+disk peak_bytes=1630729421 written_keys=39271606 g=17 part_bytes=1256691488 work_peak_bytes=1256691488 layer_bytes=152445824 layer_keys=4763878 layer_ms=16145353 finish_j_look=27489673 finish_j_calc=2464530
+  progress checked=246287 passed=41160 candidates~50051477 46800.2s hist=107492/100099/36397/2294/5/0
+  progress checked=2912237 passed=420357 candidates~50051477 47400.2s hist=1341926/1213738/344486/12002/85/0
+  progress checked=5331692 passed=680780 candidates~50051477 48000.2s hist=2297641/2359346/652373/22186/146/0
+  progress checked=7366232 passed=894549 candidates~50051477 48600.2s hist=3038665/3342850/948784/35726/207/0
+  progress checked=9436260 passed=1093919 candidates~50051477 49200.2s hist=3852766/4291304/1242037/49927/226/0
+  progress checked=11357350 passed=1292907 candidates~50051477 49800.2s hist=4489035/5257731/1546884/63448/252/0
+  progress checked=12623736 passed=1449482 candidates~50051477 50400.2s hist=4834136/5886832/1822483/79799/486/0
+  progress checked=14866490 passed=1693115 candidates~50051477 51000.2s hist=5776855/6873900/2125401/89762/572/0
+  progress checked=16635432 passed=1889348 candidates~50051477 51600.2s hist=6538482/7625268/2365013/105732/935/2
+  progress checked=18078159 passed=2024110 candidates~50051477 52200.2s hist=7051718/8311076/2591105/123074/1179/7
+  progress checked=19970429 passed=2209505 candidates~50051477 52800.2s hist=7780115/9187418/2862171/139442/1276/7
+  progress checked=21445284 passed=2389593 candidates~50051477 53400.2s hist=8410652/9767123/3112683/153019/1796/11
+  progress checked=23883097 passed=2665302 candidates~50051477 54000.2s hist=9563799/10761882/3389590/165830/1985/11
+  progress checked=25779650 passed=2916339 candidates~50051477 54600.3s hist=10159167/11761369/3679068/177791/2242/13
+  progress checked=27042875 passed=3256312 candidates~50051477 55200.3s hist=10571404/12336521/3942539/189721/2675/15
+  progress checked=27871226 passed=3537990 candidates~50051477 55800.3s hist=10809708/12700507/4147493/210083/3417/18
+  progress checked=28686520 passed=3817672 candidates~50051477 56400.3s hist=11042331/13052414/4356885/230979/3892/19
+  progress checked=29563358 passed=4086382 candidates~50051477 57000.3s hist=11311652/13433228/4562476/251489/4492/21
+  progress checked=30289923 passed=4320909 candidates~50051477 57600.3s hist=11508793/13743349/4759527/273179/5048/27
+  progress checked=31052104 passed=4544577 candidates~50051477 58200.3s hist=11637510/14081815/5032248/295433/5071/27
+  progress checked=31638754 passed=4667119 candidates~50051477 58800.3s hist=11728579/14341676/5239220/324098/5154/27
+  progress checked=32244097 passed=4857413 candidates~50051477 59400.3s hist=11805454/14603597/5480052/349758/5209/27
+  progress checked=32916657 passed=5052495 candidates~50051477 60000.3s hist=11914805/14899145/5721594/375796/5290/27
+  progress checked=33479587 passed=5184466 candidates~50051477 60600.3s hist=11997913/15147307/5922873/406082/5385/27
+  progress checked=34249292 passed=5379945 candidates~50051477 61200.3s hist=12145564/15502129/6166693/429235/5644/27
+g=18 layer=5500017 total=20862840 175571.4s J呼び出し 99623007 計算 9457174 計 950.2s 節点 4499062604 通過 9259123 708.5s 近道 8331056 J1 rejected 2416605 aborted 0
+disk peak_bytes=2057274778 written_keys=50051477 g=18 part_bytes=1601647360 work_peak_bytes=1601647360 layer_bytes=176002240 layer_keys=5500017 layer_ms=14813706 finish_j_look=34694177 finish_j_calc=3492960
+  progress checked=808392 passed=141629 candidates~57965380 61800.3s hist=306800/360444/135598/5533/17/0
+  progress checked=3873695 passed=723537 candidates~57965380 62400.3s hist=1722504/1651635/488320/11174/62/0
+  progress checked=6595358 passed=1158220 candidates~57965380 63000.3s hist=2915687/2836281/825109/18115/165/1
+  progress checked=8971411 passed=1487524 candidates~57965380 63600.4s hist=3886990/3907122/1150164/26880/254/1
+  progress checked=11885812 passed=1877545 candidates~57965380 64200.4s hist=5200484/5162939/1488065/34036/287/1
+  progress checked=14062065 passed=2216814 candidates~57965380 64800.4s hist=6003485/6184160/1832165/41884/370/1
+  progress checked=15571485 passed=2444611 candidates~57965380 65400.4s hist=6486829/6920714/2109412/53858/670/2
+  progress checked=18353253 passed=2854181 candidates~57965380 66000.4s hist=7839147/8036430/2415599/61247/827/3
+  progress checked=20434561 passed=3090812 candidates~57965380 66600.4s hist=8783660/8899572/2677724/72547/1055/3
+  progress checked=22507273 passed=3307744 candidates~57965380 67200.4s hist=9638215/9814795/2968695/84372/1193/3
+  progress checked=24922943 passed=3569708 candidates~57965380 67800.4s hist=10744015/10823732/3259768/93972/1450/6
+  progress checked=28403304 passed=3983603 candidates~57965380 68400.4s hist=12606801/12112672/3582195/100087/1543/6
+  progress checked=30657524 passed=4319172 candidates~57965380 69000.4s hist=13568833/13100639/3875354/111016/1676/6
+  progress checked=32368933 passed=4691363 candidates~57965380 69600.4s hist=14266056/13843765/4131542/125507/2056/7
+  progress checked=33374947 passed=5016787 candidates~57965380 70200.4s hist=14569172/14279949/4379705/143651/2462/8
+  progress checked=34380523 passed=5328442 candidates~57965380 70800.4s hist=14880953/14708640/4627053/161050/2819/8
+  progress checked=35346409 passed=5589916 candidates~57965380 71400.4s hist=15179751/15117099/4864138/182334/3078/9
+  progress checked=36698420 passed=6001526 candidates~57965380 72000.4s hist=15664999/15681721/5149906/198490/3292/12
+  progress checked=37730062 passed=6227472 candidates~57965380 72600.4s hist=15902984/16164670/5444430/214603/3363/12
+  progress checked=38693515 passed=6428837 candidates~57965380 73200.4s hist=16085687/16628170/5746442/229807/3397/12
+  progress checked=39780117 passed=6637435 candidates~57965380 73800.4s hist=16314663/17144845/6074451/242726/3420/12
+g=19 layer=6856383 total=27719223 188305.5s J呼び出し 140456698 計算 14710888 計 1504.1s 節点 7095230034 通過 14407042 1141.8s 近道 12872721 J1 rejected 3095735 aborted 0
+disk peak_bytes=2402760700 written_keys=57965380 g=19 part_bytes=1854892256 work_peak_bytes=1854892256 layer_bytes=219405984 layer_keys=6856383 layer_ms=12734183 finish_j_look=40833691 finish_j_calc=5253714
+  progress checked=485181 passed=93278 candidates~78927026 74400.4s hist=239042/183537/61875/723/4/0
+  progress checked=2347260 passed=466613 candidates~78927026 75000.4s hist=997654/971668/365641/12184/112/1
+  progress checked=5586760 passed=1118135 candidates~78927026 75600.4s hist=2437385/2407226/726455/15570/123/1
+  progress checked=8611498 passed=1655139 candidates~78927026 76200.4s hist=3837757/3683889/1067574/22131/146/1
+  progress checked=11262002 passed=2100914 candidates~78927026 76800.4s hist=4961073/4884665/1385002/31075/186/1
+  progress checked=13618658 passed=2508802 candidates~78927026 77400.5s hist=5941396/5938395/1696715/41921/230/1
+  progress checked=15903621 passed=2938612 candidates~78927026 78000.5s hist=6819551/7014563/2017256/51995/255/1
+  progress checked=19005203 passed=3453968 candidates~78927026 78600.5s hist=8344793/8258356/2341508/60255/290/1
+  progress checked=21534214 passed=3882524 candidates~78927026 79200.5s hist=9346245/9435615/2683225/68823/305/1
+  progress checked=23381456 passed=4212478 candidates~78927026 79800.5s hist=9918551/10416541/2963236/82636/490/2
+  progress checked=25637099 passed=4562767 candidates~78927026 80400.5s hist=10874715/11393554/3272517/95784/527/2
+  progress checked=28783888 passed=5042936 candidates~78927026 81000.5s hist=12530090/12568972/3579507/104649/668/2
+  progress checked=30696995 passed=5276295 candidates~78927026 81600.5s hist=13470207/13269680/3835509/120780/817/2
+  progress checked=32522836 passed=5495726 candidates~78927026 82200.5s hist=14326892/13964801/4092927/137201/1012/3
+  progress checked=35149378 passed=5795258 candidates~78927026 82800.5s hist=15734533/14879879/4382799/150980/1184/3
+  progress checked=38877631 passed=6323679 candidates~78927026 83400.5s hist=17818329/16172238/4729096/156753/1212/3
+  progress checked=40891649 passed=6702365 candidates~78927026 84000.5s hist=18764824/16941982/5011575/172010/1255/3
+  progress checked=43376247 passed=7115500 candidates~78927026 84600.5s hist=20134937/17757613/5298469/183894/1331/3
+  progress checked=44501188 passed=7456436 candidates~78927026 85200.5s hist=20483103/18238145/5577303/201120/1514/3
+  progress checked=45827432 passed=7818010 candidates~78927026 85800.5s hist=20955434/18791549/5861400/217360/1686/3
+  progress checked=46871019 passed=8162208 candidates~78927026 86400.5s hist=21283714/19218007/6130404/236996/1891/7
+  progress checked=48669440 passed=8564228 candidates~78927026 87000.5s hist=21984009/19985934/6449815/247722/1952/8
+  progress checked=49994418 passed=8819382 candidates~78927026 87600.5s hist=22406252/20583415/6738115/264521/2107/8
+g=20 layer=9091794 total=36811017 202215.9s J呼び出し 192263104 計算 24058720 計 2427.6s 節点 10927020345 通過 23599895 1893.5s 近道 21147340 J1 rejected 3911680 aborted 0
+disk peak_bytes=3212026417 written_keys=78927026 g=20 part_bytes=2525664960 work_peak_bytes=2525664960 layer_bytes=290939008 layer_keys=9091794 layer_ms=13910394 finish_j_look=51806406 finish_j_calc=9347832
+  progress checked=51806406 passed=9091794 candidates~78927026 88200.5s hist=23019482/21477495/7036965/270300/2156/8
+  progress checked=2239911 passed=402875 candidates~119684680 88800.5s hist=876810/1046400/309077/7600/24/0
+  progress checked=3540823 passed=629754 candidates~119684680 89400.5s hist=1254385/1683736/577503/25075/123/1
+  progress checked=6628170 passed=1243028 candidates~119684680 90000.5s hist=2535850/3134865/927872/29453/129/1
+  progress checked=10352954 passed=1953388 candidates~119684680 90600.5s hist=4354709/4693567/1270840/33704/133/1
+  progress checked=13519826 passed=2465331 candidates~119684680 91200.5s hist=5888457/5971460/1619561/40207/140/1
+  progress checked=16493882 passed=2955134 candidates~119684680 91800.5s hist=7284771/7192180/1970174/46594/162/1
+  progress checked=19333028 passed=3410242 candidates~119684680 92400.5s hist=8538422/8422266/2319396/52769/174/1
+  progress checked=21711617 passed=3867417 candidates~119684680 93000.5s hist=9519110/9459466/2671641/61204/195/1
+  progress checked=24003419 passed=4230432 candidates~119684680 93600.5s hist=10496037/10424436/3011866/70837/242/1
+  progress checked=26323141 passed=4653472 candidates~119684680 94200.6s hist=11401232/11462202/3381930/77520/256/1
+  progress checked=28978320 passed=5192926 candidates~119684680 94800.6s hist=12604533/12554357/3734284/84873/272/1
+  progress checked=31871588 passed=5683738 candidates~119684680 95400.6s hist=14122630/13591509/4062957/94198/293/1
+  progress checked=34526972 passed=6147832 candidates~119684680 96000.6s hist=15289085/14694910/4443337/99341/298/1
+  progress checked=37039957 passed=6563565 candidates~119684680 96600.6s hist=16298097/15834322/4801016/106172/349/1
+  progress checked=39346610 passed=6906558 candidates~119684680 97200.6s hist=17235888/16828499/5168060/113721/441/1
+  progress checked=41584132 passed=7238177 candidates~119684680 97800.6s hist=18288757/17654450/5516044/124434/446/1
+  progress checked=45298264 passed=7748120 candidates~119684680 98400.6s hist=20372142/18931029/5865829/128698/563/3
+  progress checked=47762431 passed=8036515 candidates~119684680 99000.6s hist=21706854/19753476/6161327/140163/608/3
+  progress checked=50052631 passed=8306955 candidates~119684680 99600.6s hist=22884915/20573662/6442233/151097/721/3
+--- 2026-12-01 07:51:41 Windows Update の再起動で止まったので再開（手動）
+N=7 B=78: 初期状態の下界 68
+disk block=1917396 key_bytes=32 memory_gb=24 resume=true
+disk resumed g=20 layer=9091794 total=36811017
+disk progress resumed g=20 phase=finish offset=9091794 serial=5 parts=30
+  progress checked=4778618 passed=560724 candidates~119684680 600.0s hist=2910671/1616184/243501/8227/35/0
+  progress checked=10885719 passed=1504768 candidates~119684680 1200.0s hist=6705337/3682674/486932/10734/42/0
+  progress checked=14935187 passed=2302260 candidates~119684680 1800.0s hist=9009402/5144831/763802/17091/61/0
+  progress checked=17403325 passed=2961792 candidates~119684680 2400.0s hist=10050149/6223204/1107001/22796/175/0
+  progress checked=19983788 passed=3515487 candidates~119684680 3000.0s hist=11299061/7272484/1381114/30910/219/0
+g=21 layer=11931820 total=48742837 216754.2s J呼び出し 21700625 計算 3953327 計 201.8s 節点 1554751908 通過 3887399 166.9s 近道 3521149 J1 rejected 164271 aborted 0
+disk peak_bytes=4722088074 written_keys=119684680 g=21 part_bytes=3829909920 work_peak_bytes=3829909920 layer_bytes=381819680 layer_keys=11931820 layer_ms=3355194 finish_j_look=21700625 finish_j_calc=3953327
+  progress checked=1127802 passed=186459 candidates~176505935 3600.0s hist=616412/473443/37786/161/0/0
+  progress checked=4953563 passed=828606 candidates~176505935 4200.0s hist=2269124/2348592/332887/2948/12/0
+  progress checked=7764131 passed=1360834 candidates~176505935 4800.0s hist=3545255/3605699/597571/15550/56/0
+  progress checked=13889111 passed=2447637 candidates~176505935 5400.0s hist=6867063/6184130/821672/16190/56/0
+  progress checked=20542055 passed=3460308 candidates~176505935 6000.0s hist=10960536/8499288/1065198/16973/60/0
+  progress checked=26429677 passed=4308266 candidates~176505935 6600.0s hist=14290942/10808013/1312529/18129/64/0
+  progress checked=31437425 passed=5028968 candidates~176505935 7200.0s hist=16917832/12921669/1577764/20090/70/0
+  progress checked=36346506 passed=5847766 candidates~176505935 7800.0s hist=19505960/14957375/1861259/21835/77/0
+  progress checked=40137393 passed=6422010 candidates~176505935 8400.0s hist=21195457/16743620/2174752/23483/81/0
+  progress checked=44628682 passed=7225384 candidates~176505935 9000.0s hist=23393846/18744530/2465701/24522/83/0
+  progress checked=49558440 passed=8038969 candidates~176505935 9600.0s hist=26270869/20519619/2739830/28035/87/0
+  progress checked=54343841 passed=8873971 candidates~176505935 10200.0s hist=28749839/22549568/3014992/29347/95/0
+  progress checked=59752424 passed=9628763 candidates~176505935 10800.0s hist=31431779/25012240/3278007/30299/99/0
+  progress checked=64108643 passed=10170309 candidates~176505935 11400.0s hist=33593721/26902919/3578814/33087/102/0
+  progress checked=71156573 passed=10963697 candidates~176505935 12000.0s hist=38152365/29177179/3792542/34366/121/0
+  progress checked=74900924 passed=11397326 candidates~176505935 12600.0s hist=40258650/30559276/4044065/38792/141/0
+  progress checked=80362607 passed=12019183 candidates~176505935 13200.0s hist=43792412/32244586/4283090/42314/205/0
+  progress checked=86296281 passed=12818168 candidates~176505935 13800.0s hist=47256950/34469905/4525457/43761/208/0
+  progress checked=90297795 passed=13577600 candidates~176505935 14400.0s hist=49556388/35915823/4775147/50211/226/0
+  progress checked=92352023 passed=14058927 candidates~176505935 15000.0s hist=50344066/36924419/5017407/65867/264/0
+  progress checked=94649358 passed=14577408 candidates~176505935 15600.0s hist=51286382/38016165/5265962/80554/295/0
+  progress checked=96351285 passed=14943951 candidates~176505935 16200.0s hist=51979580/38790903/5478691/101685/426/0
+g=22 layer=15103889 total=63846726 229839.9s J呼び出し 119044497 計算 24126775 計 1303.3s 節点 9316863062 通過 23773712 1115.4s 近道 20941159 J1 rejected 1569911 aborted 0
+disk peak_bytes=6804287232 written_keys=176505935 g=22 part_bytes=5648190144 work_peak_bytes=5648190144 layer_bytes=483325792 layer_keys=15103889 layer_ms=13085737 finish_j_look=97343872 finish_j_calc=20173448
+  progress checked=1811781 passed=240681 candidates~241141392 16800.0s hist=997088/740904/73633/156/0/0
+  progress checked=6089390 passed=945284 candidates~241141392 17400.0s hist=2721879/3022860/342726/1919/6/0
+  progress checked=9174937 passed=1364830 candidates~241141392 18000.0s hist=3907656/4635806/623718/7749/8/0
+  progress checked=11793865 passed=1730161 candidates~241141392 18600.1s hist=4875696/5964029/938370/15697/73/0
+  progress checked=17501578 passed=2705611 candidates~241141392 19200.1s hist=7851959/8456682/1176543/16321/73/0
+  progress checked=25328785 passed=3685515 candidates~241141392 19800.1s hist=12642678/11289673/1379564/16796/74/0
+  progress checked=31652315 passed=4428166 candidates~241141392 20400.1s hist=16279609/13753838/1600793/18001/74/0
+  progress checked=37932479 passed=5170987 candidates~241141392 21000.1s hist=19750581/16361400/1801056/19368/74/0
+  progress checked=43143073 passed=5786943 candidates~241141392 21600.1s hist=22443725/18631197/2046660/21417/74/0
+  progress checked=48040950 passed=6454756 candidates~241141392 22200.1s hist=24750640/21003554/2263576/23105/75/0
+  progress checked=52988327 passed=7184812 candidates~241141392 22800.1s hist=27365278/23079873/2517639/25460/77/0
+  progress checked=56584904 passed=7713868 candidates~241141392 23400.1s hist=28794997/24969142/2792600/28087/78/0
+  progress checked=61250862 passed=8326672 candidates~241141392 24000.1s hist=30958505/27231416/3030672/30188/81/0
+  progress checked=65810146 passed=9010175 candidates~241141392 24600.1s hist=33194535/29299154/3284172/32203/82/0
+  progress checked=70868206 passed=9759539 candidates~241141392 25200.1s hist=36137286/31164246/3530328/36264/82/0
+  progress checked=75554813 passed=10571605 candidates~241141392 25800.1s hist=38507894/33222478/3785895/38459/87/0
+  progress checked=81857120 passed=11385222 candidates~241141392 26400.1s hist=42002386/35823921/3991436/39279/98/0
+  progress checked=87326492 passed=11981491 candidates~241141392 27000.1s hist=44822534/38292921/4170195/40742/100/0
+  progress checked=93026346 passed=12608707 candidates~241141392 27600.1s hist=48156683/40446851/4380094/42610/108/0
+  progress checked=98664581 passed=13122610 candidates~241141392 28200.1s hist=51704928/42291201/4619588/48756/108/0
+  progress checked=102360876 passed=13569138 candidates~241141392 28800.1s hist=53565440/43825923/4914128/55276/109/0
+  progress checked=109835278 passed=14365551 candidates~241141392 29400.1s hist=58546630/46115740/5115726/57064/118/0
+  progress checked=113488476 passed=14899310 candidates~241141392 30000.1s hist=60351278/47679382/5395813/61879/124/0
+  progress checked=117697864 passed=15704831 candidates~241141392 30600.1s hist=62671226/49278195/5681863/66453/127/0
+  progress checked=119657007 passed=16218771 candidates~241141392 31200.1s hist=63293627/50238167/6051794/73288/131/0
+  progress checked=121951164 passed=16818515 candidates~241141392 31800.1s hist=64182220/51275095/6414278/79434/137/0
+  progress checked=123500657 passed=17195036 candidates~241141392 32400.1s hist=64685960/51950473/6773636/90449/139/0
+  progress checked=124924816 passed=17535860 candidates~241141392 33000.1s hist=65172561/52544681/7104388/102916/270/0
+g=23 layer=17770191 total=81616917 246737.3s J呼び出し 245139727 計算 50056483 計 2774.9s 節点 18628294276 通過 49365978 2411.1s 近道 42922833 J1 rejected 3353355 aborted 0
+disk peak_bytes=9150329584 written_keys=241141392 g=23 part_bytes=7716524800 work_peak_bytes=7716524800 layer_bytes=568647392 layer_keys=17770191 layer_ms=16897346 finish_j_look=126095230 finish_j_calc=25929708
+  progress checked=700280 passed=71927 candidates~290210872 33600.1s hist=388708/287424/24122/26/0/0
+  progress checked=6694147 passed=745363 candidates~290210872 34200.1s hist=3597091/2874012/221561/1483/0/0
+  progress checked=11766725 passed=1393035 candidates~290210872 34800.1s hist=6137006/5157282/469065/3372/0/0
+  progress checked=14095510 passed=1822067 candidates~290210872 35400.1s hist=6822273/6482965/784832/5439/1/0
+  progress checked=18343179 passed=2242196 candidates~290210872 36000.1s hist=9021491/8301474/1011731/8437/46/0
+  progress checked=26564886 passed=3176577 candidates~290210872 36600.1s hist=14253680/11129004/1173199/8957/46/0
+  progress checked=35610468 passed=4047662 candidates~290210872 37200.1s hist=20530701/13725119/1344973/9629/46/0
+  progress checked=42806864 passed=4688838 candidates~290210872 37800.1s hist=24918384/16342140/1535465/10829/46/0
+  progress checked=49500009 passed=5315306 candidates~290210872 38400.1s hist=28965043/18772293/1750006/12621/46/0
+  progress checked=55872432 passed=5940275 candidates~290210872 39000.1s hist=32621879/21269901/1966574/14032/46/0
+  progress checked=61635675 passed=6643404 candidates~290210872 39600.1s hist=35879752/23544235/2195711/15930/47/0
+  progress checked=66920536 passed=7190646 candidates~290210872 40200.1s hist=38789726/25640084/2473414/17265/47/0
+  progress checked=71289877 passed=7745041 candidates~290210872 40800.1s hist=40838111/27684700/2747963/19052/51/0
+  progress checked=77798659 passed=8384296 candidates~290210872 41400.1s hist=44556210/30248633/2974314/19451/51/0
+  progress checked=83656975 passed=9082558 candidates~290210872 42000.1s hist=48025169/32392940/3217220/21593/53/0
+  progress checked=88803200 passed=9744345 candidates~290210872 42600.1s hist=51049450/34228169/3500042/25485/54/0
+  progress checked=94226483 passed=10456391 candidates~290210872 43200.1s hist=54004092/36446639/3748429/27267/56/0
+  progress checked=99964769 passed=11222472 candidates~290210872 43800.1s hist=57105944/38851279/3978951/28538/57/0
+  progress checked=107084312 passed=11838572 candidates~290210872 44400.1s hist=61542974/41315618/4195264/30394/62/0
+  progress checked=113400875 passed=12382996 candidates~290210872 45000.1s hist=65275327/43638833/4454190/32461/64/0
+  progress checked=119433484 passed=12872754 candidates~290210872 45600.1s hist=68950519/45719241/4729246/34414/64/0
+  progress checked=123717166 passed=13319329 candidates~290210872 46200.1s hist=71008261/47649761/5022336/36744/64/0
+  progress checked=130727606 passed=14091737 candidates~290210872 46800.1s hist=75371704/50065541/5252192/38105/64/0
+  progress checked=135319188 passed=14659651 candidates~290210872 47400.1s hist=77663713/52069223/5545024/41164/64/0
+  progress checked=140537758 passed=15604467 candidates~290210872 48000.1s hist=80509047/54181150/5804431/43064/66/0
+  progress checked=142591312 passed=16101101 candidates~290210872 48600.1s hist=81053164/55386455/6105029/46598/66/0
+  progress checked=144712114 passed=16596729 candidates~290210872 49200.1s hist=81618597/56615632/6428937/48880/68/0
+  progress checked=147249816 passed=17194988 candidates~290210872 49800.1s hist=82420390/58024903/6753629/50826/68/0
+  progress checked=149150420 passed=17678712 candidates~290210872 50400.1s hist=82847291/59205174/7044787/53100/68/0
+  progress checked=150433814 passed=18042137 candidates~290210872 51000.1s hist=83138992/59907250/7327362/60123/87/0
+  progress checked=152066546 passed=18407786 candidates~290210872 51600.1s hist=83577660/60824617/7598342/65779/148/0
+g=24 layer=18682206 total=100299123 265330.6s J呼び出し 398564693 計算 81611728 計 4539.9s 節点 29171819221 通過 80540278 3995.2s 近道 69096980 J1 rejected 5226270 aborted 0
+disk peak_bytes=10936565013 written_keys=290210872 g=24 part_bytes=9286748224 work_peak_bytes=9286748224 layer_bytes=597831872 layer_keys=18682206 layer_ms=18593864 finish_j_look=153424966 finish_j_calc=31555245
+  progress checked=1095522 passed=75112 candidates~303805886 52200.1s hist=746624/329926/18841/131/0/0
+  progress checked=8300368 passed=681399 candidates~303805886 52800.1s hist=4908012/3160509/231356/491/0/0
+  progress checked=14340250 passed=1331776 candidates~303805886 53400.1s hist=8109942/5790676/438332/1300/0/0
+  progress checked=16960766 passed=1782158 candidates~303805886 54000.1s hist=8890983/7280040/784453/5290/0/0
+  progress checked=20941344 passed=2152846 candidates~303805886 54600.1s hist=10959431/8883434/1086753/11721/5/0
+  progress checked=32562674 passed=2921953 candidates~303805886 55200.1s hist=19762258/11549168/1238753/12490/5/0
+  progress checked=42103610 passed=3509982 candidates~303805886 55800.1s hist=26535594/14140439/1414034/13538/5/0
+  progress checked=50459242 passed=4067601 candidates~303805886 56400.1s hist=32009171/16833312/1601906/14848/5/0
+  progress checked=58257406 passed=4629899 candidates~303805886 57000.1s hist=36771678/19687178/1783330/15215/5/0
+  progress checked=65705503 passed=5265073 candidates~303805886 57600.1s hist=41612783/22069988/2005714/17013/5/0
+  progress checked=71496645 passed=5713930 candidates~303805886 58200.1s hist=44638394/24598374/2241885/17987/5/0
+  progress checked=78150294 passed=6241227 candidates~303805886 58800.1s hist=48403735/27269376/2458743/18435/5/0
+  progress checked=85192513 passed=6738589 candidates~303805886 59400.1s hist=52807359/29678616/2686138/20395/5/0
+  progress checked=92139864 passed=7473090 candidates~303805886 60000.1s hist=57140142/32085176/2892789/21751/6/0
+  progress checked=98665340 passed=8053398 candidates~303805886 60600.1s hist=60979227/34554690/3108504/22912/7/0
+  progress checked=104990846 passed=8753505 candidates~303805886 61200.1s hist=64495733/37139294/3332445/23367/7/0
+  progress checked=113045727 passed=9203963 candidates~303805886 61800.1s hist=69510177/40009455/3501945/24143/7/0
+  progress checked=121166339 passed=9726187 candidates~303805886 62400.1s hist=74832166/42641007/3668228/24929/9/0
+  progress checked=126419190 passed=10140722 candidates~303805886 63000.1s hist=77593146/44938014/3861980/26041/9/0
+  progress checked=133352425 passed=11000480 candidates~303805886 63600.1s hist=81744042/47552195/4029378/26801/9/0
+  progress checked=139113732 passed=11561319 candidates~303805886 64200.1s hist=85011174/49828196/4246582/27771/9/0
+  progress checked=145820514 passed=12598650 candidates~303805886 64800.1s hist=88855670/52505004/4431699/28132/9/0
+  progress checked=148058235 passed=13080778 candidates~303805886 65400.1s hist=89529212/53710285/4782134/36595/9/0
+  progress checked=150603663 passed=13659428 candidates~303805886 66000.1s hist=90273150/55165726/5124154/40624/9/0
+  progress checked=152871139 passed=14147617 candidates~303805886 66600.1s hist=90918755/56418048/5488149/46178/9/0
+  progress checked=155796792 passed=14771249 candidates~303805886 67200.1s hist=91926939/57979525/5840941/49378/9/0
+  progress checked=157857147 passed=15272372 candidates~303805886 67800.1s hist=92464985/59127638/6208339/56176/9/0
+  progress checked=159693157 passed=15707300 candidates~303805886 68400.1s hist=92933970/60090007/6601072/68078/30/0
+  progress checked=161717030 passed=16111985 candidates~303805886 69000.1s hist=93524672/61146758/6968090/77427/83/0
+g=25 layer=16470541 total=116769664 282816.8s J呼び出し 562163045 計算 113650683 計 6311.0s 節点 39035325433 通過 112197739 5602.4s 近道 94975817 J1 rejected 7093258 aborted 0
+disk peak_bytes=11415338244 written_keys=303805886 g=25 part_bytes=9721788672 work_peak_bytes=9721788672 layer_bytes=527058624 layer_keys=16470541 layer_ms=17486210 finish_j_look=163598352 finish_j_calc=32038955
+  progress checked=401497 passed=18565 candidates~254409790 69600.2s hist=280334/114373/6783/7/0/0
+  progress checked=9690640 passed=664195 candidates~254409790 70200.2s hist=6561761/2980284/147954/641/0/0
+  progress checked=15605076 passed=1194057 candidates~254409790 70800.2s hist=9999246/5226931/376905/1994/0/0
+  progress checked=18426244 passed=1621382 candidates~254409790 71400.2s hist=10832313/6886999/701907/5024/1/0
+  progress checked=32158586 passed=2099112 candidates~254409790 72000.2s hist=21826415/9486776/840101/5293/1/0
+  progress checked=41979479 passed=2507183 candidates~254409790 72600.2s hist=28877972/12104891/990447/6168/1/0
+  progress checked=50637150 passed=2920319 candidates~254409790 73200.2s hist=34826460/14649831/1153815/7043/1/0
+  progress checked=59459755 passed=3416305 candidates~254409790 73800.2s hist=40861693/17270075/1319846/8140/1/0
+  progress checked=68058109 passed=3848374 candidates~254409790 74400.2s hist=46846504/19693464/1509512/8628/1/0
+  progress checked=76048311 passed=4395497 candidates~254409790 75000.2s hist=52281149/22038988/1718222/9951/1/0
+  progress checked=84210907 passed=4902089 candidates~254409790 75600.2s hist=57582352/24717647/1900382/10525/1/0
+  progress checked=93584491 passed=5339321 candidates~254409790 76200.2s hist=64251298/27260735/2061403/11054/1/0
+  progress checked=102457589 passed=5741998 candidates~254409790 76800.2s hist=70387805/29816795/2240565/12423/1/0
+  progress checked=110349225 passed=6175548 candidates~254409790 77400.2s hist=75486435/32394446/2454910/13433/1/0
+  progress checked=117323377 passed=7140718 candidates~254409790 78000.2s hist=79658957/34984749/2664776/14894/1/0
+  progress checked=125759087 passed=8108626 candidates~254409790 78600.2s hist=85230376/37663919/2849267/15524/1/0
+  progress checked=128780965 passed=8652878 candidates~254409790 79200.2s hist=86240675/39369680/3152276/18333/1/0
+  progress checked=131857734 passed=9235068 candidates~254409790 79800.2s hist=87185052/41187073/3465190/20418/1/0
+  progress checked=135413576 passed=9793254 candidates~254409790 80400.2s hist=88585220/43018125/3787798/22432/1/0
+  progress checked=138737074 passed=10468075 candidates~254409790 81000.2s hist=89670815/44975998/4065260/25000/1/0
+  progress checked=140847130 passed=10915000 candidates~254409790 81600.2s hist=90191942/46246070/4379037/30080/1/0
+  progress checked=143413657 passed=11375537 candidates~254409790 82200.2s hist=90942019/47759064/4678526/34032/16/0
+g=26 layer=11859556 total=128629220 296182.1s J呼び出し 708685440 計算 142345356 計 7795.2s 節点 46511005368 通過 140571748 6963.1s 近道 117948028 J1 rejected 8546477 aborted 0
+disk peak_bytes=9645523315 written_keys=254409790 g=26 part_bytes=8141113568 work_peak_bytes=8141113568 layer_bytes=379507200 layer_keys=11859556 layer_ms=13365326 finish_j_look=146522395 finish_j_calc=28694673
+  progress checked=146522395 passed=11859556 candidates~254409790 82800.2s hist=92219216/49294014/4969708/39420/37/0
+  progress checked=10329844 passed=407670 candidates~169735977 83400.2s hist=7663088/2545667/120909/180/0/0
+  progress checked=14360085 passed=927786 candidates~169735977 84000.2s hist=9358305/4639560/360987/1233/0/0
+  progress checked=28455072 passed=1232009 candidates~169735977 84600.2s hist=20703453/7255422/494820/1377/0/0
+  progress checked=39577048 passed=1582098 candidates~169735977 85200.2s hist=28872077/10046959/656602/1410/0/0
+  progress checked=49860088 passed=1953243 candidates~169735977 85800.2s hist=36214897/12806975/836726/1490/0/0
+  progress checked=61108469 passed=2287518 candidates~169735977 86400.2s hist=44303425/15841229/962198/1617/0/0
+  progress checked=70885784 passed=2613737 candidates~169735977 87000.2s hist=50763477/18999395/1121183/1729/0/0
+  progress checked=81733381 passed=3483244 candidates~169735977 87600.2s hist=58533638/21936384/1261572/1787/0/0
+  progress checked=87902219 passed=4300500 candidates~169735977 88200.2s hist=62334891/24087910/1476762/2656/0/0
+  progress checked=92057739 passed=5006648 candidates~169735977 88800.2s hist=64040477/26289957/1724000/3305/0/0
+  progress checked=96746089 passed=5652551 candidates~169735977 89400.2s hist=66182101/28615983/1944382/3623/0/0
+  progress checked=99715610 passed=6226306 candidates~169735977 90000.2s hist=67211663/30283174/2215107/5666/0/0
+  progress checked=102957948 passed=6757554 candidates~169735977 90600.2s hist=68363424/32126116/2461471/6937/0/0
+g=27 layer=7117109 total=135746329 304423.6s J呼び出し 814349210 計算 162865651 計 8801.5s 節点 51170333326 通過 160861764 7889.3s 近道 134367659 J1 rejected 9566425 aborted 0
+disk peak_bytes=6565878929 written_keys=169735977 g=27 part_bytes=5431551488 work_peak_bytes=5431551488 layer_bytes=227749024 layer_keys=7117109 layer_ms=8241244 finish_j_look=105663770 finish_j_calc=20520295
+  progress checked=3516543 passed=67029 candidates~89868917 91200.2s hist=2976280/523024/17234/5/0/0
+  progress checked=13523352 passed=562736 candidates~89868917 91800.2s hist=10281822/3020140/221288/102/0/0
+  progress checked=26673009 passed=849156 candidates~89868917 92400.2s hist=20270193/6108460/294233/123/0/0
+  progress checked=40705852 passed=1399623 candidates~89868917 93000.2s hist=31462200/8870815/372666/171/0/0
+  progress checked=50823269 passed=2214778 candidates~89868917 93600.2s hist=38706007/11575390/541600/272/0/0
+  progress checked=56896276 passed=3106034 candidates~89868917 94200.2s hist=42049439/14073176/773309/352/0/0
+  progress checked=61653595 passed=3813379 candidates~89868917 94800.2s hist=44369629/16181065/1102390/511/0/0
+g=28 layer=4072706 total=139819035 308483.3s J呼び出し 878354965 計算 177170211 計 9453.2s 節点 53945180698 通過 175011039 8491.8s 近道 145889908 J1 rejected 10168074 aborted 0
+disk peak_bytes=3613403579 written_keys=89868917 g=28 part_bytes=2875805472 work_peak_bytes=2875805472 layer_bytes=130328320 layer_keys=4072706 layer_ms=4059527 finish_j_look=64005755 finish_j_calc=14304560
+  progress checked=5528627 passed=296961 candidates~47164497 95400.2s hist=4166917/1299539/62087/84/0/0
+  progress checked=19163612 passed=755330 candidates~47164497 96000.2s hist=15058702/3961612/143181/117/0/0
+  progress checked=31674893 passed=1848059 candidates~47164497 96600.2s hist=24781405/6604267/288918/303/0/0
+g=29 layer=2445477 total=142264512 310353.0s J呼び出し 915288897 計算 187157820 計 9867.5s 節点 55545293711 通過 184905259 8878.3s 近道 154205744 J1 rejected 10438968 aborted 0
+disk peak_bytes=1945613269 written_keys=47164497 g=29 part_bytes=1509264000 work_peak_bytes=1509264000 layer_bytes=78257184 layer_keys=2445477 layer_ms=1869623 finish_j_look=36933932 finish_j_calc=9987609
+  progress checked=4357157 passed=243596 candidates~28142518 97200.2s hist=3359362/943053/54642/100/0/0
+  progress checked=18788904 passed=1105976 candidates~28142518 97800.2s hist=15077368/3522480/188763/293/0/0
+g=30 layer=1592949 total=143857461 311410.3s J呼び出し 938189404 計算 193249742 計 10130.7s 節点 56578497960 通過 190939541 9125.0s 近道 159195327 J1 rejected 10546422 aborted 0
+disk peak_bytes=1160136683 written_keys=28142518 g=30 part_bytes=900560640 work_peak_bytes=900560640 layer_bytes=50976352 layer_keys=1592949 layer_ms=1057225 finish_j_look=22900507 finish_j_calc=6091922
+  progress checked=8273216 passed=367394 candidates~19334888 98400.2s hist=6337249/1844635/91327/5/0/0
+g=31 layer=1039494 total=144896955 312108.9s J呼び出し 954572104 計算 198845719 計 10348.8s 節点 57374244250 通過 196491922 9331.5s 近道 163930463 J1 rejected 10590836 aborted 0
+disk peak_bytes=781231768 written_keys=19334888 g=31 part_bytes=618716448 work_peak_bytes=618716448 layer_bytes=33265856 layer_keys=1039494 layer_ms=698634 finish_j_look=16382700 finish_j_calc=5595977
+  progress checked=6643086 passed=280846 candidates~14060767 99000.2s hist=5206102/1399369/37613/2/0/0
+g=32 layer=675792 total=145572747 312588.0s J呼び出し 966635041 計算 202246260 計 10503.5s 節点 57980004848 通過 199854973 9477.5s 近道 166566498 J1 rejected 10611984 aborted 0
+disk peak_bytes=555826876 written_keys=14060767 g=32 part_bytes=449944576 work_peak_bytes=449944576 layer_bytes=21627392 layer_keys=675792 layer_ms=479015 finish_j_look=12062937 finish_j_calc=3400541
+g=33 layer=419593 total=145992340 312895.9s J呼び出し 975346962 計算 204772782 計 10619.3s 節点 58402443818 通過 202350041 9586.9s 近道 168425659 J1 rejected 10630667 aborted 0
+disk peak_bytes=388331014 written_keys=9999909 g=33 part_bytes=319997120 work_peak_bytes=319997120 layer_bytes=13428576 layer_keys=419593 layer_ms=307950 finish_j_look=8711921 finish_j_calc=2526522
+  progress checked=3462656 passed=105087 candidates~6656731 99600.2s hist=3017977/438052/6626/1/0/0
+g=34 layer=241230 total=146233570 313081.3s J呼び出し 981220167 計算 206737393 計 10705.3s 節点 58679592802 通過 204292501 9668.9s 近道 169807262 J1 rejected 10651552 aborted 0
+disk peak_bytes=255801816 written_keys=6656731 g=34 part_bytes=213015424 work_peak_bytes=213015424 layer_bytes=7720448 layer_keys=241230 layer_ms=185369 finish_j_look=5873205 finish_j_calc=1964611
+g=35 layer=121418 total=146354988 313176.4s J呼び出し 984805245 計算 208123342 計 10764.3s 節点 58856170665 通過 205665285 9725.9s 近道 170719497 J1 rejected 10671700 aborted 0
+disk peak_bytes=153639203 written_keys=4018653 g=35 part_bytes=128596928 work_peak_bytes=128596928 layer_bytes=3886048 layer_keys=121418 layer_ms=95108 finish_j_look=3585078 finish_j_calc=1385949
+g=36 layer=53730 total=146408718 313217.6s J呼び出し 986653728 計算 208814710 計 10795.8s 節点 58952142063 通過 206348142 9756.3s 近道 171109091 J1 rejected 10689152 aborted 0
+disk peak_bytes=79147456 written_keys=2056764 g=36 part_bytes=65816480 work_peak_bytes=65816480 layer_bytes=1719712 layer_keys=53730 layer_ms=41176 finish_j_look=1848483 finish_j_calc=691368
+g=37 layer=20176 total=146428894 313230.1s J呼び出し 987463075 計算 209148386 計 10810.9s 節点 58999305089 通過 206674970 9770.4s 近道 171276939 J1 rejected 10700364 aborted 0
+disk peak_bytes=34955057 written_keys=896891 g=37 part_bytes=28700544 work_peak_bytes=28700544 layer_bytes=645792 layer_keys=20176 layer_ms=12526 finish_j_look=809347 finish_j_calc=333676
+g=38 layer=7642 total=146436536 313233.2s J呼び出し 987752488 計算 209285626 計 10816.8s 節点 59018139246 通過 206805869 9775.4s 近道 171343054 J1 rejected 10705781 aborted 0
+disk peak_bytes=12885684 written_keys=321054 g=38 part_bytes=10273760 work_peak_bytes=10273760 layer_bytes=244608 layer_keys=7642 layer_ms=3048 finish_j_look=289413 finish_j_calc=137240
+g=39 layer=3279 total=146439815 313234.0s J呼び出し 987855720 計算 209343850 計 10819.2s 節点 59026587102 通過 206857893 9777.2s 近道 171372017 J1 rejected 10708019 aborted 0
+disk peak_bytes=4696863 written_keys=115633 g=39 part_bytes=3700288 work_peak_bytes=3700288 layer_bytes=104960 layer_keys=3279 layer_ms=777 finish_j_look=103232 finish_j_calc=58224
+g=40 layer=1547 total=146441362 313234.2s J呼び出し 987901229 計算 209372857 計 10820.3s 節点 59030606982 通過 206881588 9778.0s 近道 171386630 J1 rejected 10708814 aborted 0
+disk peak_bytes=2056602 written_keys=51765 g=40 part_bytes=1656512 work_peak_bytes=1656512 layer_bytes=49536 layer_keys=1547 layer_ms=248 finish_j_look=45509 finish_j_calc=29007
+g=41 layer=729 total=146442091 313234.3s J呼び出し 987924935 計算 209387745 計 10820.9s 節点 59032453230 通過 206892807 9778.3s 近道 171393317 J1 rejected 10709395 aborted 0
+disk peak_bytes=1040651 written_keys=26932 g=41 part_bytes=861856 work_peak_bytes=861856 layer_bytes=23360 layer_keys=729 layer_ms=119 finish_j_look=23706 finish_j_calc=14888
+g=42 layer=224 total=146442315 313234.4s J呼び出し 987937019 計算 209394781 計 10821.2s 節点 59033286324 通過 206897705 9778.5s 近道 171395669 J1 rejected 10710042 aborted 0
+disk peak_bytes=514441 written_keys=13543 g=42 part_bytes=433408 work_peak_bytes=433408 layer_bytes=7200 layer_keys=224 layer_ms=64 finish_j_look=12084 finish_j_calc=7036
+g=43 layer=44 total=146442359 313234.4s J呼び出し 987940806 計算 209397247 計 10821.2s 節点 59033540809 通過 206899254 9778.5s 近道 171396257 J1 rejected 10710288 aborted 0
+disk peak_bytes=169895 written_keys=4279 g=43 part_bytes=136960 work_peak_bytes=136960 layer_bytes=1440 layer_keys=44 layer_ms=33 finish_j_look=3787 finish_j_calc=2466
+g=44 layer=5 total=146442364 313234.5s J呼び出し 987941628 計算 209397903 計 10821.3s 節点 59033596616 通過 206899631 9778.5s 近道 171396388 J1 rejected 10710352 aborted 0
+disk peak_bytes=39493 written_keys=928 g=44 part_bytes=29728 work_peak_bytes=29728 layer_bytes=192 layer_keys=5 layer_ms=23 finish_j_look=822 finish_j_calc=656
+g=45 layer=0 total=146442364 313234.5s J呼び出し 987941743 計算 209398018 計 10821.3s 節点 59033603118 通過 206899685 9778.5s 近道 171396407 J1 rejected 10710363 aborted 0
+disk peak_bytes=6821 written_keys=131 g=45 part_bytes=4224 work_peak_bytes=4224 layer_bytes=32 layer_keys=0 layer_ms=22 finish_j_look=115 finish_j_calc=115
+N=7 B=78: 77手以内の解なし → T ≥ 78（たどった状態 146442364、313234.5s）

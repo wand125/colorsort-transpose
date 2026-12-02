@@ -20,6 +20,8 @@ def general(n):
 def lower_kind(n, lower, upper):
     if n <= 5:
         return ("exhaustive search", "全探索")
+    if lower > general(n) and n == 7 and lower >= 78:
+        return ("pruned search with the strengthened bound J1X", "強化した下界 J1X を使った枝刈り全探索")
     if lower > general(n):
         return ("pruned search with the bound J", "下界 J を使った枝刈り全探索")
     return ("general bound (3N²−N−4)/2", "一般式 (3N²−N−4)/2")
