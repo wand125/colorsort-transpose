@@ -80,8 +80,8 @@
   "fit": 105,
   "lower_en": "pruned search with the bound J",
   "lower_ja": "下界 J を使った枝刈り全探索",
-  "upper_en": "earlier recorded solution",
-  "upper_ja": "以前から記録されていた手順"
+  "upper_en": "beam search",
+  "upper_ja": "ビーム探索"
  },
  {
   "N": 9,
