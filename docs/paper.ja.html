@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>色そろえパズルの転置問題：論文</title>
-<meta name="description" content="色そろえパズルの転置問題について、6 色までの最短手数の確定値、一般の下界、24 色までの検証済みの上界をまとめた。">
+<title>カラーソートパズルの転置問題：論文</title>
+<meta name="description" content="カラーソートパズルの転置問題について、6 色までの最短手数の確定値、一般の下界、24 色までの検証済みの上界をまとめた。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400&family=Noto+Serif+JP:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
@@ -29,7 +29,7 @@ window.MathJax = { tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\
 
 <header>
   <p class="eyebrow">組合せパズル · プレプリント草稿</p>
-  <h1>\(N\) 本のスタックを空き 1 本で転置する：色そろえパズルは 6 色で 55 手、一般には \((3N^2-N-4)/2\) 手以上</h1>
+  <h1>\(N\) 本のスタックを空き 1 本で転置する：カラーソートパズルは 6 色で 55 手、一般には \((3N^2-N-4)/2\) 手以上</h1>
   <p class="byline">wand125 · 2026 年 11 月 · 確認用の草稿</p>
 </header>
 
@@ -54,7 +54,7 @@ window.MathJax = { tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\
 
 <section id="intro" class="prose">
 <h2>1. 問題と結果</h2>
-<p>扱うのは、「ボールソート」「色そろえ」と呼ばれるゲームのうち、玉をどの玉の上にも置ける版である。色は \(N\) 色、玉は各色 \(N\) 個、スタックは \(N+1\) 本で、これを<em>レーン</em>と呼ぶ。容量はどれも \(N\)。レーンには \(0,\dots,N\) の番号を付ける。初期配置では、レーン 0 が空で、レーン \(1,\dots,N\) はどれも下から色 \(1,2,\dots,N\) の順である。<em>1 手</em>は、空でないレーンの一番上の玉を、玉が \(N\) 個未満の別のレーンの一番上に置く操作である。どのレーンも空か同じ色 \(N\) 個である配置を<em>完成形</em>と呼ぶ。\(T(N)\) は、初期配置から完成形までの最少手数である。</p>
+<p>扱うのは、「ボールソート」「カラーソート」と呼ばれるゲームのうち、玉をどの玉の上にも置ける版である。色は \(N\) 色、玉は各色 \(N\) 個、スタックは \(N+1\) 本で、これを<em>レーン</em>と呼ぶ。容量はどれも \(N\)。レーンには \(0,\dots,N\) の番号を付ける。初期配置では、レーン 0 が空で、レーン \(1,\dots,N\) はどれも下から色 \(1,2,\dots,N\) の順である。<em>1 手</em>は、空でないレーンの一番上の玉を、玉が \(N\) 個未満の別のレーンの一番上に置く操作である。どのレーンも空か同じ色 \(N\) 個である配置を<em>完成形</em>と呼ぶ。\(T(N)\) は、初期配置から完成形までの最少手数である。</p>
 <p>初期配置では横の段がどれも 1 色で、完成形では縦の列がどれも 1 色になる。つまり、スタックでできた \(N\times N\) の配列を、空きスタック 1 本で転置する問題である。</p>
 
 <div class="stmt">

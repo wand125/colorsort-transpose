@@ -1,4 +1,4 @@
-# 色そろえパズルのオンラインジャッジ
+# カラーソートパズルのオンラインジャッジ
 
 GitHub App でログインし、2〜24 色の手順を提出する Cloudflare Worker です。ブラウザと Worker が同じ replay 関数を使い、Actions が既存の Python replay でもう一度検証します。`wrangler.toml` の `keep_names = false` は、ブラウザへ渡す関数にバンドル内の補助関数への参照を混入させないために必要です。
 

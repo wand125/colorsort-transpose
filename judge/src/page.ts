@@ -5,7 +5,7 @@ export function page(): string {
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Color sort — Online judge</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
 <body><main class="page"><header class="bar"><span class="site">Color sort · Online judge</span><label><span data-i18n="language">言語</span> <select id="language" aria-label="Language"><option value="ja">日本語</option><option value="en">English</option></select></label></header>
-<h1 data-i18n="title">色そろえパズルの手順を提出</h1><p class="prose" data-i18n="intro">今の上界より短い手順が新記録になります。同じ手数では記録は入れ替わりません。</p>
+<h1 data-i18n="title">カラーソートパズルの手順を提出</h1><p class="prose" data-i18n="intro">今の上界より短い手順が新記録になります。同じ手数では記録は入れ替わりません。</p>
 <p><a id="public-site" data-i18n="publicSite">パズルの規則・公開サイト</a></p>
 <div class="account"><a class="btn primary" id="login" href="/login" data-i18n="login">GitHub でログイン</a><span id="identity" hidden><img id="avatar" width="32" height="32" alt=""><span id="login-name"></span> <button id="logout" type="button" data-i18n="logout">ログアウト</button></span></div>
 <form id="submission"><label for="n" data-i18n="colors">色数（下界・上界・差）</label><select id="n" name="n">${Array.from({ length: 23 }, (_, i) => `<option value="${i + 2}">${i + 2}</option>`).join('')}</select>
@@ -22,7 +22,7 @@ function browserMain(replayFn: typeof replay): void {
   type HistoryRow = { n: number; length: number; login: string; created_at: string };
   const messages = {
     ja: {
-      language: '言語', title: '色そろえパズルの手順を提出', intro: '今の上界より短い手順が新記録になります。同じ手数では記録は入れ替わりません。',
+      language: '言語', title: 'カラーソートパズルの手順を提出', intro: '今の上界より短い手順が新記録になります。同じ手数では記録は入れ替わりません。',
       publicSite: 'パズルの規則・公開サイト', login: 'GitHub でログイン', logout: 'ログアウト', colors: '色数（下界・上界・差）',
       moves: '手順（1 手 2 文字、移動元 → 移動先）', format: 'レーン番号は 0–9, a–o。base36 小文字、最大 5000 手。前後の空白は取り除きます。',
       submit: '提出する', records: '現在の記録', lower: '下界', upper: '上界', gap: '差', holder: '記録保持者', history: '採用された提出の履歴', date: '日時', count: '手数',
