@@ -5,7 +5,7 @@
 Website: <https://wand125.github.io/colorsort-transpose/> — overview, paper ([English](https://wand125.github.io/colorsort-transpose/paper.html), [日本語](https://wand125.github.io/colorsort-transpose/paper.ja.html)), [data](https://wand125.github.io/colorsort-transpose/data.html) and an [animated replay](https://wand125.github.io/colorsort-transpose/play.html) of the solutions.
 
 Computer-assisted results on a ball-sort ("colour sort") puzzle from one fixed starting position:
-exact optimal move counts for up to 6 colours, a general lower bound, verified upper bounds for up to 24 colours,
+exact optimal move counts for up to 7 colours, a general lower bound, verified upper bounds for up to 24 colours,
 and the code that produced them.
 
 ## The problem
